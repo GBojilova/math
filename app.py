@@ -108,13 +108,12 @@ init_db()
 
 
 @app.route("/")
-def index():
+def home():
+    return render_template("home.html")
+
+@app.route("/practice")
+def practice():
     return render_template("index.html")
-
-
-@app.route("/admin")
-def admin():
-    return render_template("admin.html")
 
 
 # --- АДМИН ВХОД И ПАРОЛА ---
