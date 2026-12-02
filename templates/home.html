@@ -1,1 +1,78 @@
-
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Математически портал</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f3f6fa;
+      color: #1e293b;
+      padding: 20px;
+    }
+    .container {
+      max-width: 520px;
+      width: 100%;
+      background: #ffffff;
+      padding: 36px 28px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+    }
+    p {
+      margin: 0 0 28px;
+      color: #475569;
+      font-size: 15px;
+    }
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .btn {
+      display: block;
+      padding: 15px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+    .btn-test {
+      background: #0284c7;
+      color: #ffffff;
+    }
+    .btn-lovable {
+      background: #0f766e;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Добре дошли</h1>
+    <p>Изберете какво искате да отворите:</p>
+    <div class="buttons">
+      <a href="/practice" class="btn btn-test">Практика и задачи</a>
+      <a href="https://lovable.dev/projects/e5b2827a-4d5d-4fa4-b710-7b46363daf08?magic_link=mc_19106519-002c-4aba-92a7-e7fc7c76c74f class="btn btn-lovable">Горска олимпиада</a>
+    </div>
+  </div>
+</body>
+</html>
